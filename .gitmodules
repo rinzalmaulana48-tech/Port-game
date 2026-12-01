@@ -1,0 +1,3 @@
+[submodule "craft-anything"]
+	path = craft-anything
+	url = https://github.com/storytold/craft-anything.git
